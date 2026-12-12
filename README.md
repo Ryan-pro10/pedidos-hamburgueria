@@ -1,4 +1,4 @@
-# Pedidos Hamburgueria — Projeto 5
+# Pedidos Hamburgueria 
 
 Sistema só de software para hamburgueria: cardápio no celular/tablet do cliente,
 TV da cozinha, tela do balcão e painel do dono, sincronizados pelo Supabase Realtime.
